@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_uart_inline_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_uart_inline" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="389.029 ns"></ZoomStartTime>
+      <ZoomEndTime time="633.303 ns"></ZoomEndTime>
+      <Cursor1Time time="525.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="196"></NameColumnWidth>
+      <ValueColumnWidth column_width="250"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject type="logic" fp_name="/tb_uart_inline/ui_clk">
+      <obj_property name="ElementShortName">ui_clk</obj_property>
+      <obj_property name="ObjectShortName">ui_clk</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/word_addr">
+      <obj_property name="ElementShortName">word_addr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">word_addr[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/bram_rd_addr">
+      <obj_property name="ElementShortName">bram_rd_addr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_rd_addr[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/bram_rd_data">
+      <obj_property name="ElementShortName">bram_rd_data[63:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_rd_data[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/word_buf">
+      <obj_property name="ElementShortName">word_buf[63:0]</obj_property>
+      <obj_property name="ObjectShortName">word_buf[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/uart_state">
+      <obj_property name="ElementShortName">uart_state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">uart_state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/ui_rst">
+      <obj_property name="ElementShortName">ui_rst</obj_property>
+      <obj_property name="ObjectShortName">ui_rst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/done">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/tx">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/tx_busy">
+      <obj_property name="ElementShortName">tx_busy</obj_property>
+      <obj_property name="ObjectShortName">tx_busy</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/uart_data_in">
+      <obj_property name="ElementShortName">uart_data_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">uart_data_in[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/uart_data_en">
+      <obj_property name="ElementShortName">uart_data_en</obj_property>
+      <obj_property name="ObjectShortName">uart_data_en</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/led_uart_done">
+      <obj_property name="ElementShortName">led_uart_done</obj_property>
+      <obj_property name="ObjectShortName">led_uart_done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/memory">
+      <obj_property name="ElementShortName">memory[0:255][63:0]</obj_property>
+      <obj_property name="ObjectShortName">memory[0:255][63:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_uart_inline/busy">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/byte_idx">
+      <obj_property name="ElementShortName">byte_idx[2:0]</obj_property>
+      <obj_property name="ObjectShortName">byte_idx[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/current_byte">
+      <obj_property name="ElementShortName">current_byte[7:0]</obj_property>
+      <obj_property name="ObjectShortName">current_byte[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_IDLE">
+      <obj_property name="ElementShortName">UART_IDLE[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_IDLE[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_BRAM_REQ">
+      <obj_property name="ElementShortName">UART_BRAM_REQ[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_BRAM_REQ[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_BRAM_LATCH">
+      <obj_property name="ElementShortName">UART_BRAM_LATCH[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_BRAM_LATCH[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_BRAM_LATCH2">
+      <obj_property name="ElementShortName">UART_BRAM_LATCH2[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_BRAM_LATCH2[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_SEND_BYTE">
+      <obj_property name="ElementShortName">UART_SEND_BYTE[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_SEND_BYTE[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_WAIT_HIGH">
+      <obj_property name="ElementShortName">UART_WAIT_HIGH[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_WAIT_HIGH[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_WAIT_LOW">
+      <obj_property name="ElementShortName">UART_WAIT_LOW[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_WAIT_LOW[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_NEXT_BYTE">
+      <obj_property name="ElementShortName">UART_NEXT_BYTE[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_NEXT_BYTE[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_uart_inline/UART_FINISH">
+      <obj_property name="ElementShortName">UART_FINISH[3:0]</obj_property>
+      <obj_property name="ObjectShortName">UART_FINISH[3:0]</obj_property>
+   </wvobject>
+</wave_config>

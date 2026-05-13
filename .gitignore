@@ -1,0 +1,23 @@
+# Vivado
+*.jou
+*.log
+*.str
+*.cache
+*.hw
+*.ip_user_files
+*.runs
+*.sim
+*.gen
+*.xpr
+
+# Quartus
+db/
+incremental_db/
+output_files/
+
+# General
+*.bit
+*.bin
+*.tmp
+*.swp
+.DS_Store
